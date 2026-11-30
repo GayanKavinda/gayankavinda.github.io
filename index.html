@@ -3,6 +3,21 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      // Restore SPA route from GitHub Pages 404.html redirect
+      (function (l) {
+        if (l.search[1] === '/') {
+          var decoded = l.search
+            .slice(1)
+            .split('&')
+            .map(function (s) {
+              return s.replace(/~and~/g, '&');
+            })
+            .join('?');
+          window.history.replaceState(null, null, l.pathname.slice(0, -1) + decoded + l.hash);
+        }
+      })(window.location);
+    </script>
     <title>Gayan Gamlath | Full Stack Developer & UI/UX Designer</title>
     <!-- Primary Meta Tags -->
     <meta name="title" content="Gayan Gamlath | Full Stack Developer & UI/UX Designer" />
@@ -52,12 +67,12 @@
         } catch(e) {}
       })();
     </script>
-    <script type="module" crossorigin src="/assets/index-lm6-qA-I.js"></script>
+    <script type="module" crossorigin src="/assets/index-c7u7w-M8.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-BWaJ3C7D.js">
-    <link rel="modulepreload" crossorigin href="/assets/use-transform-D1hHMaSE.js">
-    <link rel="modulepreload" crossorigin href="/assets/Footer-90vtbpG-.js">
-    <link rel="modulepreload" crossorigin href="/assets/use-scroll-Bfdwz7H-.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-mCZFlcrn.css">
+    <link rel="modulepreload" crossorigin href="/assets/proxy-CM-aiGlD.js">
+    <link rel="modulepreload" crossorigin href="/assets/Footer-C9N04IXV.js">
+    <link rel="modulepreload" crossorigin href="/assets/use-scroll-Ca6ESoyz.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-mKIid6_W.css">
   </head>
 
   <body>
